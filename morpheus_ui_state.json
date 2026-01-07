@@ -1,0 +1,126 @@
+{
+    "morpheus-gallery-27rcxramp_1": {
+        "selected_talent_id": "model_26",
+        "filters": {
+            "name": "",
+            "tags": "",
+            "logic": "OR",
+            "gender": "",
+            "age_group": "",
+            "ethnicity": "",
+            "favorites_only": false
+        }
+    },
+    "morpheus-gallery-2va932zfz_2": {
+        "selected_talent_id": "model_01",
+        "filters": {
+            "name": "",
+            "tags": "",
+            "logic": "OR",
+            "gender": "",
+            "age_group": "",
+            "ethnicity": ""
+        }
+    },
+    "morpheus-gallery-rg8agdro4_3": {
+        "selected_talent_id": "model_07",
+        "filters": {
+            "name": "",
+            "tags": "",
+            "logic": "OR",
+            "gender": "",
+            "age_group": "",
+            "ethnicity": ""
+        }
+    },
+    "morpheus-gallery-r8qsyj6zi_3": {
+        "selected_talent_id": "model_01",
+        "filters": {
+            "name": "",
+            "tags": "",
+            "logic": "OR",
+            "gender": "",
+            "age_group": "",
+            "ethnicity": ""
+        }
+    },
+    "morpheus-gallery-nzbf0lhoc_4": {
+        "selected_talent_id": "model_01",
+        "filters": {
+            "name": "",
+            "tags": "",
+            "logic": "OR",
+            "gender": "",
+            "age_group": "",
+            "ethnicity": ""
+        }
+    },
+    "morpheus-gallery-sla8bp15e_1": {
+        "selected_talent_id": "model_17",
+        "filters": {
+            "name": "",
+            "tags": "",
+            "logic": "OR",
+            "gender": "",
+            "age_group": "",
+            "ethnicity": ""
+        }
+    },
+    "morpheus-gallery-bt8vly1mh_2": {
+        "selected_talent_id": "model_01",
+        "filters": {
+            "name": "",
+            "tags": "",
+            "logic": "OR",
+            "gender": "",
+            "age_group": "",
+            "ethnicity": ""
+        }
+    },
+    "morpheus-gallery-0h4x06v26_3": {
+        "selected_talent_id": "model_07",
+        "filters": {
+            "name": "",
+            "tags": "",
+            "logic": "OR",
+            "gender": "",
+            "age_group": "",
+            "ethnicity": ""
+        }
+    },
+    "morpheus-gallery-8tltklrni_1": {
+        "selected_talent_id": "model_17",
+        "filters": {
+            "name": "",
+            "tags": "",
+            "logic": "OR",
+            "gender": "",
+            "age_group": "",
+            "ethnicity": ""
+        }
+    },
+    "morpheus-gallery-87mhzpxv4_3": {
+        "selected_talent_id": "model_54",
+        "filters": {
+            "name": "",
+            "tags": "",
+            "logic": "OR",
+            "gender": "",
+            "age_group": "",
+            "ethnicity": "",
+            "favorites_only": false
+        }
+    },
+    "morpheus-gallery-ablqmbbr2_1": {
+        "selected_talent_id": "model_41",
+        "filters": {
+            "name": "",
+            "tags": "",
+            "logic": "OR",
+            "gender": "female",
+            "age_group": "young_adult",
+            "ethnicity": "asian",
+            "favorites_only": false
+        }
+    }
+}
